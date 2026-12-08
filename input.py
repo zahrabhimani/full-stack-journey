@@ -1,0 +1,5 @@
+name = input("what is ur name?")
+print(name)
+a = (input("what is ur number?"))
+b = (input("what is ur number?"))
+print(a+b) 
